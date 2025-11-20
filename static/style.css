@@ -1,0 +1,12 @@
+.container{
+    background-color: aliceblue;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.theform{
+    background-color: rgb(202, 230, 255);
+    padding: 10px;
+}
